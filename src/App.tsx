@@ -1,7 +1,12 @@
 import "./App.css";
+import MapReduce from "./components/MapReduce";
 
 function App() {
-  return <></>;
+  return (
+    <>
+      <MapReduce />
+    </>
+  );
 }
 
 export default App;
